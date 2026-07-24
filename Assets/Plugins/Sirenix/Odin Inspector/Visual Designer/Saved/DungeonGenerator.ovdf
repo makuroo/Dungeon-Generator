@@ -1,0 +1,30 @@
+OVDF v1.1
+DungeonGenerator, Assembly-CSharp
+MetaGuid:7bbbf78a8883a094d881bb77ebc37134
+
+# GenerateRooms()
+Visibility: Shown
+
+# Start()
+Visibility: Hidden
+
+# GenerateRoom()
+Visibility: Shown
+
+# ClearRoom()
+Visibility: Shown
+
+# GenerateGraph()
+Visibility: Shown
+
+# BuildRoom()
+Visibility: Shown
+
+# BuildDungeon()
+Visibility: Shown
+
+# ClearAll()
+Visibility: Shown
+
+# CreateGrid()
+Visibility: Shown
