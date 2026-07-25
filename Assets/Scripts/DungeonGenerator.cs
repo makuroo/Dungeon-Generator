@@ -79,7 +79,7 @@ public class DungeonGenerator : MonoBehaviour
             }
         }
 
-        var corridorGenerator = new RoomTemplateGenerator.CorridorTemplateGenerator();
+        var corridorGenerator = new CorridorTemplateGenerator();
         var corridorGroups = corridorGenerator.GenerateTemplate(nodes);
         foreach (var corridorGroup in corridorGroups)
         {
@@ -228,7 +228,8 @@ public class DungeonGenerator : MonoBehaviour
     
     public void GenerateGrid()
     {
-        _grid = new Grid(_layerCount, _maxRoomPerLayer, 50);
+        //Cellsize should always divisible by room block size else there will be gaps between corridor and target door
+        _grid = new Grid(_layerCount, _maxRoomPerLayer, (int) _roomBlockScale * 10);
     }
 
     public void ClearAll()
